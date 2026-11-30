@@ -21,7 +21,7 @@ authors:
     home: https://zhixinshu.github.io
 selected: true
 arxiv: 
-page: https://interverse.github.io
+page: https://interverse-wm.github.io
 # code:
 video: 
 # page_video: "#video-section"
