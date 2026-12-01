@@ -80,7 +80,7 @@ params:
     - name: github
       url: "https://github.com/shinying"
     - name: googlescholar
-      url: "https://scholar.google.com/citations?hl=en&user=_B6D-wkAAAAJ&view_op=list_works&sortby=pubdate"
+      url: "https://scholar.google.com/citations?user=_B6D-wkAAAAJ&sortby=pubdate"
     - name: linkedin
       url: "https://www.linkedin.com/in/hsinyinglee"
 
