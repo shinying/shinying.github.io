@@ -9,7 +9,7 @@ buildDrafts: false
 buildFuture: false
 buildExpired: false
 
-googleAnalytics: G-R2M9JEHJLQ
+googleAnalytics: GTM-M56975BQ
 
 minify:
   disableXML: true
